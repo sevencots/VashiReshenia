@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Tailwind старт</title>
+
+		<!-- Подключаем Tailwind -->
+		<script src="https://cdn.tailwindcss.com"></script> 
+		<!-- tsParticles (библиотека для частиц) -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+	<!-- FONTS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Exo+2&display=swap" rel="stylesheet">
+
+	<style>
+
+
+    /* Убираем прокрутку при абсолютном позиционировании */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      /* overflow: hidden; */
+    }
+
+		/* Glow эффект с blur */
+    .particle-glow {
+      filter: blur(4px);
+      mix-blend-mode: screen;
+    }
+
+	@font-face {
+		font-family: 'PIXY';
+		src: url('/assets/fonts/PIXY.otf') format('otf'); /* путь от public/ */
+		font-weight: 400;
+		font-style: normal;
+		font-display: swap;
+	}
+
+	@font-face {
+		font-family: 'W3$IP';
+		src: url('./assets/fonts/w3-ip.ttf') format('ttf'); /* путь от public/ */
+		font-weight: 400;
+		font-style: normal;
+		font-display: swap;
+	}
+
+	/* @font-face {
+		font-family: "exo-2-variable";
+		src: url("https://fonts.adobe.com/fonts/exo-2-variable?vf-instance=ExtraBold&vf-font-size=100&vf-font=Exo2-Regular") format("truetype");
+		font-style: ExtraBold; 
+		font-weight: 800; 
+	} */
+
+	.exo-2-1 {
+		font-family: "Exo 2", sans-serif;
+		font-optical-sizing: auto;
+		font-weight: 600;
+		font-style: normal;
+		color: white;
+		font-size: 3rem;
+		line-height: 1.2;
+		letter-spacing: 0.2rem;
+		text-transform: uppercase;
+		text-shadow: 3px 3px #195fa1; /*558abb*/
+	}
+	.exo-2-2 {
+		font-family: "Exo 2", sans-serif;
+		font-optical-sizing: auto;
+		font-style: normal;
+		/* text-transform: uppercase; */
+	}
+
+  </style>
+
+	</head>
+
+	<body class="text-gray-900 overflow-auto font-sans">
+		<!-- bg-gray-100 || bg-gradient-to-tr from-indigo-400 via-purple-500 to-violet-700 -->
+		<div class="min-h-screen h-auto relative flex flex-col bg-gradient-to-tr from-gray-700 via-purple-500 to-white"> <!-- весь экран, вертикальная колонка -->
+			<!-- Элемент для частиц -->
+  		<div id="tsparticles" class="absolute inset-0 z-10"></div>
+
+			<!-- ШАПКА -->
+			<header class="bg-white/90 shadow z-10 h-auto">
+				<div class="container mx-auto">
+					<div class="flex flex-row">
+						<img class="w-14 ml-10" src="C:\Users\Admin\Documents\IT Website\assets\Nout.png" alt="Project image" />
+						<h1 class="text-2xl font-bold exo-2-2 mt-2 ml-6 tracking-widest">IT Услуги Под Ключ</h1>
+					</div>
+				</div>
+			</header>
+
+			<!-- Главная страница с эффектом стекла и красивой композицией -->
+			<div class="relative z-10 w-full h-screen bg-cover bg-center" style="background-image: url('./assets/DC-Cooling-Release-main_i_2.jpg');">
+				<!-- Затенение фона -->
+				<div class="absolute inset-0 bg-black/50"></div>
+
+				<!-- Контент -->
+				<div class="relative z-20 flex flex-col lg:flex-row justify-between items-start lg:items-center px-6 lg:px-20 py-10 gap-10 h-full">
+					<!-- justify-between - только во flex, Расставляет элементы поочередно / по краям контейнера
+					items-start - выравнивает элементы по верхнему краю
+					gap - расстояение мжеду эл-ми -->
+
+					<!-- Левая стеклянная карточка -->
+					<div class="backdrop-blur-xl bg-white/30 border border-white/20 rounded-3xl p-8 w-full lg:w-1/2 shadow-2xl">
+						<!-- <h1 class="text-3xl lg:text-4xl font-bold text-white mb-4 leading-snug">
+							Комплексная поддержка вашей IT-инфраструктуры
+						</h1> -->
+						<h1 class="text-3xl lg:text-4xl font-bold text-white mb-4 leading-snug exo-2-2">
+							Комплексная поддержка вашей IT-инфраструктуры
+						</h1>
+						<ul class="text-white/90 text-base lg:text-lg leading-relaxed list-disc pl-5 space-y-2">
+							<li>IT под ключ — от железа и софта до серверов и сайтов</li>
+							<li>Без лишней бюрократии — решаем, а не перекладываем</li>
+							<li>Безопасность на первом месте — защита данных и систем</li>
+							<li>Удобный формат работы — абонентка, разовые задачи, проекты</li>
+						</ul>
+						<div class="mt-6 text-sm italic text-white/60">
+							"Хороший IT-специалист — это тот, про кого вы забыли, потому что всё работает."
+						</div>
+						<!-- <button class="mt-6 bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-full font-medium transition">
+							Получить консультацию
+						</button> -->
+						<button class="mt-6 bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-full font-medium transition">
+							Получить консультацию
+						</button>
+					</div>
+
+					<!-- Карточки справа -->
+					<div class="flex flex-col gap-6 w-full lg:w-1/2">
+						<!-- Блок 1 -->
+						<div class="bg-[#1f2937] p-6 rounded-2xl shadow-xl text-white">
+							<div class="flex items-center gap-4 mb-3">
+								<span class="text-3xl">📡</span>
+								<h2 class="text-xl font-semibold ">Подключим стабильный Wi-Fi там, где его никогда не было</h2>
+							</div>
+							<p class="text-sm text-white/80">
+								Мы обеспечим стабильную связь в любом месте — от open-air фестиваля до деловой конференции. Быстро, надёжно, без провалов.
+							</p>
+							<span class="bg-blue-600/80 text-white text-xs px-3 py-1 rounded-full">📡 Выездной интернет</span>
+							<div class="mt-2 inline-block bg-blue-500 text-xs text-white px-3 py-1 rounded-full">Конференции • Фестивали</div>
+							<span class="bg-indigo-500/80 text-white text-xs px-3 py-1 rounded-full">⚡ Мобильные решения</span>
+							<div class="mt-2 inline-block bg-gray-700 text-xs text-white px-3 py-1 rounded-full">Полный охват</div>
+							<!-- <span class="bg-purple-600/80 text-white text-xs px-3 py-1 rounded-full">🧠 Умная автоматизация</span> -->
+						</div>
+
+						<!-- Блок 2 -->
+						<div class="bg-[#0f172a] p-6 rounded-2xl shadow-xl text-white">
+							<div class="flex items-center gap-4 mb-3">
+								<span class="text-3xl">💻</span>
+								<h2 class="text-xl font-semibold">Цифровые решения</h2>
+							</div>
+							<p class="text-sm text-white/80">
+								Автоматизация бизнес-процессов, создание сайтов, дизайн, чат-боты и внутренние системы под ключ. Выдвигаем в онлайн.
+							</p>
+							<div class="mt-4 inline-block bg-blue-600 text-xs px-3 py-1 rounded-full">Поддержка • Разработка</div>
+							<div class="mt-2 inline-block bg-indigo-600 text-xs text-white px-3 py-1 rounded-full">Решения, которые масштабируются.</div>
+							<div class="mt-2 inline-block bg-gray-800 text-xs text-white px-3 py-1 rounded-full">Всё под контролем, даже когда вы не следите.</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			
+			<!-- БЛОК С БЭЙДЖАМИ -->
+			<section class="bg-[#0f172a] bg-opacity-85 rounded-2xl w-[calc(100vw-5%)] my-5 mx-auto text-white py-24 px-4">
+				<div class="max-w-4xl mx-auto text-center">
+					<!-- <h1 class="text-3xl md:text-4xl font-bold mb-6">
+						Всё, что нужно для вашего <span class="text-blue-500">события</span> или <span class="text-green-400">онлайн-проекта</span>
+					</h1> -->
+					<h1 class="text-3xl md:text-4xl font-bold mb-6 text-white text-center">
+						Всё, что нужно для вашего
+						<span class="text-indigo-400">события</span> или
+						<span class="text-blue-400">онлайн-проекта</span>
+					</h1>
+					<p class="text-lg opacity-80 mb-8">
+						Мы выезжаем с интернетом туда, где его нет. А ещё создаём сайты, чат-ботов, автоматизируем и прокачиваем бизнес в онлайне.
+					</p>
+
+					<!-- Бейджи -->
+					<div class="flex flex-wrap justify-center gap-4 mt-6">
+						<span class="bg-indigo-600 text-white px-4 py-1 rounded-full text-sm">📡 Выездной интернет</span>
+						<span class="bg-blue-600 px-4 py-1 rounded-full text-sm">💻 IT-услуги</span>
+						<span class="bg-purple-600 px-4 py-1 rounded-full text-sm">⚙️ Автоматизация</span>
+					</div>
+				</div>
+			</section>
+
+	
+			<main class="flex-1 container mx-auto p-6">
+				<!-- <section class="bg-slate-900 text-white py-20 px-4">
+					<div class="max-w-5xl mx-auto">
+						<h2 class="text-center text-4xl font-bold mb-12">Что мы делаем</h2>
+						<div class="grid md:grid-cols-3 gap-8 text-center">
+
+							<div class="p-6 bg-slate-800 rounded-xl shadow-md">
+								<div class="text-4xl mb-4">📶</div>
+								<h3 class="font-semibold text-lg">Интернет на площадке</h3>
+								<p class="text-sm opacity-80 mt-2">Подключим стабильный Wi-Fi там, где его никогда не было.</p>
+							</div>
+
+							<div class="p-6 bg-slate-800 rounded-xl shadow-md">
+								<div class="text-4xl mb-4">🌐</div>
+								<h3 class="font-semibold text-lg">Сайты и веб-сервисы</h3>
+								<p class="text-sm opacity-80 mt-2">Одностраничники, корпоративные сайты и внутренние панели.</p>
+							</div>
+
+							<div class="p-6 bg-slate-800 rounded-xl shadow-md">
+								<div class="text-4xl mb-4">🤖</div>
+								<h3 class="font-semibold text-lg">Чат-боты и автоматизация</h3>
+								<p class="text-sm opacity-80 mt-2">Автоматизируем рутины. Telegram, Discord, API и прочее.</p>
+							</div>
+
+						</div>
+					</div>
+				</section> -->
+
+				<!-- Карточка 1 -->
+				<div class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 mt-5">
+					<div class="bg-gray-100 rounded-2xl shadow-md relative overflow-hidden mb-6 pb-16 max-w-md mx-auto">
+						<!-- shadow-md: тень средней плотности -->
+						<!-- overflow-hidden: чтобы обрезать внутренности по границам -->
+						<!-- max-w-md: максимум ширины — medium (~28rem) -->
+						
+						<img class="w-full h-48 object-cover" src="./assets/inet1.jpg" alt="Project image" />
+						<!-- w-full: ширина на 100% родителя -->
+						<!-- h-48: высота 12rem (~192px) -->
+						<!-- object-cover: заполняет блок, обрезая лишнее (не растягивая) -->
+
+						<div class="p-4">
+							<h3 class="text-lg font-bold text-center mb-2">Обеспечение интернета на мероприятиях</h3>
+							<p class="text-gray-700 mb-4">
+								Обеспечение бесперебойного Wi-Fi / GSM / кабельного подключения к интернету для мероприятий любого масштаба.
+							</p>
+
+							<div class="absolute bottom-3">
+								<a href="#" class="group relative inline-block px-4 py-2 bg-blue-600 overflow-hidden text-white font-medium rounded-xl hover:bg-blue-700 transition duration-200">
+									<span class="relative z-10 block transform transition-transform duration-200 group-hover:-translate-y-8">
+										Подробнее
+									</span>
+									<span class="absolute inset-0 flex items-center justify-center transform
+												translate-y-full text-white transition-transform duration-300 group-hover:translate-y-0">
+										Подробнее
+									</span>
+								</a>
+							</div>
+							<!-- inline-block: чтобы кнопка имела размер по контенту -->
+							<!-- px-4 py-2: горизонтальные и вертикальные отступы -->
+							<!-- bg-blue-600: насыщенный синий фон -->
+							<!-- text-white: белый текст -->
+							<!-- font-medium: средняя жирность -->
+							<!-- rounded: лёгкое скругление углов -->
+							<!-- hover:bg-blue-700: при наведении — темнее -->
+							<!-- transition: включает анимации -->
+							<!-- duration-200: 200мс анимации (плавность) -->
+						</div>
+					</div>
+
+					<!-- Карточка 2 -->
+					<div class="bg-gray-100 rounded-2xl shadow-md relative overflow-hidden mb-6 pb-16 max-w-md">
+						<img class="w-full h-48 object-cover" src="C:\Users\Admin\Documents\IT Website\assets\2p.jpg" alt="Project image" />
+
+						<div class="p-4">
+							<h3 class="text-lg font-bold text-center mb-2">🌐 Разработка и сопровождение сайтов</h3>
+							<p class="text-gray-700 mb-4">
+								Корпоративные сайты, визитки, порталы, CRM-Системы. Поддержка и развитие.
+							</p>
+
+							<div class="absolute bottom-3">
+								<a href="#" class="group relative inline-block px-4 py-2 bg-blue-600 overflow-hidden text-white font-medium rounded-xl hover:bg-blue-700 transition duration-200">
+									<span class="relative z-10 block transform transition-transform duration-200 group-hover:-translate-y-8">
+										Подробнее
+									</span>
+									<span class="absolute inset-0 flex items-center justify-center transform
+												translate-y-full text-white transition-transform duration-300 group-hover:translate-y-0">
+										Подробнее
+									</span>
+								</a>
+							</div>
+						</div>
+					</div>
+
+				<!-- Карточка 3 -->
+				 <div class="bg-gray-100 rounded-2xl shadow-md relative overflow-hidden mb-6 pb-16 max-w-md">
+						<img class="w-full h-48 object-cover" src="C:\Users\Admin\Documents\IT Website\assets\servernaya3.jpg" alt="Project image" />
+
+						<div class="p-4">
+							<h3 class="text-lg font-bold text-center mb-2">🖥 Серверы и сети</h3>
+							<p class="text-gray-700 mb-4">
+								Надежные локальные и облачные решения. Развертывание, мониторинг, отказоустойчивость.
+							</p>
+
+							<div class="absolute bottom-3">
+								<a href="#" class="group relative inline-block px-4 py-2 bg-blue-600 overflow-hidden text-white font-medium rounded-xl hover:bg-blue-700 transition duration-200">
+									<span class="relative z-10 block transform transition-transform duration-200 group-hover:-translate-y-8">
+										Подробнее
+									</span>
+									<span class="absolute inset-0 flex items-center justify-center transform
+												translate-y-full text-white transition-transform duration-300 group-hover:translate-y-0">
+										Подробнее
+									</span>
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Карточка 4 -->
+					<div class="bg-gray-100 rounded-2xl shadow-md relative overflow-hidden mb-6 pb-16 max-w-md">
+						<img class="w-full h-48 object-cover" src="C:\Users\Admin\Documents\IT Website\assets\3p.jpg" alt="Project image" />
+
+						<div class="p-4">
+							<h3 class="text-lg font-bold text-center mb-2">IT Аутсорсинг</h3>
+							<p class="text-gray-700 mb-4">
+								Автоматизации рутинных задач, Bitrix и 1С-интеграции, TG-Боты, поддержка готовых проектов.
+							</p>
+
+							<div class="absolute bottom-3">
+								<a href="#" class="group relative inline-block px-4 py-2 bg-blue-600 overflow-hidden text-white font-medium rounded-xl hover:bg-blue-700 transition duration-200">
+									<span class="relative z-10 block transform transition-transform duration-200 group-hover:-translate-y-8">
+										Подробнее
+									</span>
+									<span class="absolute inset-0 flex items-center justify-center transform
+												translate-y-full text-white transition-transform duration-300 group-hover:translate-y-0">
+										Подробнее
+									</span>
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Карточка 5 -->
+					<div class="bg-gray-100 rounded-2xl shadow-md relative overflow-hidden mb-6 pb-16 max-w-md">
+					<!-- <div class="backdrop-blur-xl rounded-2xl relative overflow-hidden bg-white/30 mb-6 pb-16 max-w-md shadow-2xl"> -->
+						<img class="w-full h-48 object-cover" src="C:\Users\Admin\Documents\IT Website\assets\sysadm3.jpg" alt="Project image" />
+
+						<div class="p-4 border border-white/20">
+							<h3 class="text-lg font-bold text-center mb-2">💼 Системное администрирование</h3>
+							<p class="text-gray-700 mb-4">
+								Удалённо или с выездом. Следим за безопасностью, обновлениями, доступами и работой инфраструктуры.
+							</p>
+
+							<div class="absolute bottom-3">
+								<a href="#" class="group relative inline-block px-4 py-2 bg-blue-600 overflow-hidden text-white font-medium rounded-xl hover:bg-blue-700 transition duration-200">
+									<span class="relative z-10 block transform transition-transform duration-200 group-hover:-translate-y-8">
+										Подробнее
+									</span>
+									<span class="absolute inset-0 flex items-center justify-center transform
+												translate-y-full text-white transition-transform duration-300 group-hover:translate-y-0">
+										Подробнее
+									</span>
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Карточка 6 -->
+					<div class="bg-gray-100 rounded-2xl shadow-md relative overflow-hidden mb-6 pb-16 max-w-md">
+						<img class="w-full h-48 object-cover" src="C:\Users\Admin\Documents\IT Website\assets\servernaya2.jpg" alt="Project image" />
+
+						<div class="p-4">
+							<h3 class="text-lg font-bold text-center mb-2">📡 Поддержка офисной техники</h3>
+							<p class="text-gray-700 mb-4">
+								Компьютеры, ноутбуки, МФУ, телефония. Настроим, обновим, подскажем и вовремя подменим.
+							</p>
+
+							<div class="absolute bottom-3">
+								<a href="#" class="group relative inline-block px-4 py-2 bg-blue-600 overflow-hidden text-white font-medium rounded-xl hover:bg-blue-700 transition duration-200">
+									<span class="relative z-10 block transform transition-transform duration-200 group-hover:-translate-y-8">
+										Подробнее
+									</span>
+									<span class="absolute inset-0 flex items-center justify-center transform
+												translate-y-full text-white transition-transform duration-300 group-hover:translate-y-0">
+										Подробнее
+									</span>
+								</a>
+							</div>
+						</div>
+					</div>
+			</main>
+
+			<footer class="bg-gradient-to-r from-gray-500 via-purple-700 to-gray-800 text-white p-4 text-center">
+				<!--bg-gray-800-->
+				<p>&copy; 2025 Tailwind Site</p>
+			</footer>
+		</div>
+
+
+		<!-- Инициализация частиц -->
+  <script>
+    tsParticles.load("tsparticles", {
+      fullScreen: false,
+      particles: {
+        number: {
+          value: 80,
+          density: { enable: true, area: 800 }
+        },
+        color: {
+          value: ["#ffffff"] // пастельные цвета: белый, голубой, фиолетовый, розовый
+        },
+        shape: { type: "circle" },
+        opacity: {
+          value: 0.7,
+          random: true,
+          animation: {
+            enable: true,
+            speed: 0.6,
+            minimumValue: 0.3,
+            sync: false
+          }
+        },
+        size: {
+          value: 2,
+          random: { enable: true, minimumValue: 1 }
+        },
+        move: {
+          enable: true,
+          speed: 0.3, // очень медленно двигаются
+          direction: "none",
+          outModes: { default: "bounce" }
+        }
+      },
+      interactivity: {
+        detectsOn: "canvas",
+        events: {
+          onHover: { enable: false },
+          onClick: { enable: false }
+        }
+      }
+    });
+  </script>
+	</body>
+</html>
